@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organic Poster – TikTok sign-in</title>
+<style>body { font: 16px/1.6 system-ui, -apple-system, Segoe UI, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; color: #1a1a1a; }</style>
+</head>
+<body>
+<h1>Finishing TikTok sign-in…</h1>
+<p>Handing the sign-in back to Organic Poster on this computer. If nothing happens, make sure the editor is running.</p>
+<script>
+  // TikTok only allows https redirect addresses, so this page passes the one-time code to the local app.
+  var q = location.search || "";
+  if (q) location.replace("http://localhost:5252/social/tiktok/callback" + q);
+</script>
+</body>
+</html>
